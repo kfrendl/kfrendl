@@ -5,4 +5,4 @@ I hold a BSc in Computer Science from the Faculty of Informatics at the Universi
 - 🌱 **Currently exploring:** Machine learning algorithms, statistical modeling, and AI methods
 - 🛠️ **Tools & Tech:** Python, scikit-learn, pandas, NumPy, SciPy, Jupyter, Git
 - 🎓 **Background:** Computer Science BSc → Artificial Intelligence MSc (University of Debrecen)
-- 📫 **Let's connect:** [LinkedIn]([www.linkedin.com/in/krisztián-frendl-a023a4335])
+- 📫 **Let's connect:** [LinkedIn](https://www.linkedin.com/in/krisztián-frendl-a023a4335)
